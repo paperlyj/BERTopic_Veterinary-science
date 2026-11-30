@@ -1,0 +1,29 @@
+# Install CUDA-enabled torch FIRST using the command in README.md.
+# These four pins are observed in the supplied notebook, not inferred.
+torch==2.7.1
+bertopic==0.17.4
+umap-learn==0.6.0
+hdbscan==0.8.44
+
+# The source notebook does not contain a complete environment freeze.
+# Versions below resolve at installation; record the resulting environment.
+numpy
+pandas
+scipy
+scikit-learn
+sentence-transformers
+transformers
+gensim
+joblib
+statsmodels
+networkx
+pycountry
+geopandas
+matplotlib
+matplotlib-inline
+tqdm
+ipython
+ipykernel
+jupyterlab
+nbformat
+Jinja2

@@ -1,0 +1,22 @@
+{
+  "synthetic_preprocessing_smoke_test": "PASSED",
+  "source_cells_executed_zero_based": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "fixture_input_records": 73,
+  "bibliometric_fixture_records": 68,
+  "topic_fixture_records": 67,
+  "fixture_journals": 34,
+  "progress_ui_stubbed": true,
+  "table_rendering_tested": false,
+  "e3_encoder_exact_ast_match_to_successful_recovery": true,
+  "relative_documentation_links_resolve": true,
+  "study_results_recomputed": false,
+  "gpu_encoding_executed": false
+}

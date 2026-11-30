@@ -1,0 +1,9 @@
+Model,Min_cluster_size,Number_of_topics,Topic_coherence_Cv,Topic_diversity,Outlier_ratio_percent,Silhouette_score,Topic_size_CV,Mean_intertopic_similarity,Stability_ARI_mean,Stability_assigned_ARI_mean,Largest_topic_share_percent,Pareto_status
+M1,100,185,0.8538,0.9054,28.6951,0.045,2.2178,0.4415,0.619,0.9004,15.3835,Non-dominated
+M2,200,107,0.8586,0.9103,27.0044,0.0593,1.6636,0.4557,0.6248,0.9112,15.0272,Non-dominated
+M3,300,77,0.8436,0.926,29.8399,0.0745,1.4196,0.4706,0.6387,0.9296,15.6345,Non-dominated
+M4,500,46,0.8039,0.9196,28.1333,0.0718,1.1423,0.4947,0.4989,0.7309,15.2632,Non-dominated
+M5,750,24,0.7474,0.9667,21.9937,0.0637,0.8994,0.5209,0.5213,0.7939,14.0619,Non-dominated
+M6,1000,23,0.7538,0.9696,24.401,0.0713,0.8707,0.5228,0.5057,0.7876,14.5097,Non-dominated
+M7,1500,8,0.5372,1.0,6.5766,0.0214,1.4419,0.6804,0.5438,0.5967,59.2243,Dominated
+M8,2000,7,0.5495,1.0,4.8023,0.0285,1.2738,0.6639,0.5586,0.5948,58.1205,Non-dominated

@@ -1,0 +1,21 @@
+{
+  "evidence": "Metadata and saved output of supplied KMJ_Topic.ipynb",
+  "complete_lockfile_available": false,
+  "python_from_notebook_metadata": "3.13.12",
+  "recorded_distributions": {
+    "torch": "2.7.1+cu128",
+    "bertopic": "0.17.4",
+    "umap-learn": "0.6.0",
+    "hdbscan": "0.8.44"
+  },
+  "torch_cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_model_revision": null,
+  "notes": [
+    "Other package versions were not recoverable from saved outputs; they are not invented.",
+    "The original full workflow explicitly requires CUDA.",
+    "The uploaded notebook did not pin a Hugging Face model revision.",
+    "Saved outputs report optional pyarrow and adjustText unavailable."
+  ]
+}

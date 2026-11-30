@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "code_cells_checked": 37,
+  "reference_tables_checked": 19,
+  "syntax_checked": true,
+  "source_hashes_checked": true,
+  "portable_path_configuration_exercised": true,
+  "recorded_counts_reconciled": true,
+  "full_analysis_reexecuted": false,
+  "gpu_encoding_executed": false
+}
