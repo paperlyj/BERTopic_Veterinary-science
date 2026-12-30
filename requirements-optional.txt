@@ -1,6 +1,0 @@
-# CSV output is supported without pyarrow.
-pyarrow
-# Optional label placement; can change plot label positions/visibility.
-adjustText
-# Rich notebook progress bars.
-ipywidgets
