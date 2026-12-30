@@ -1,4 +1,0 @@
-Model,Token_coverage_percent,Number_of_topics,Topic_coherence_Cv,Topic_diversity,Outlier_ratio_percent,Silhouette_score,Topic_size_CV,Mean_intertopic_similarity,Stability_ARI_mean,Stability_assigned_ARI_mean,Pareto_status
-E1,65.8684,70,0.8378,0.9414,20.8613,0.0594,1.6196,0.4539,0.5516,0.7628,Non-dominated
-E2,97.4683,77,0.8436,0.926,29.8399,0.0745,1.4196,0.4706,0.6387,0.9296,Non-dominated
-E3,100.0,72,0.8444,0.9417,26.4778,0.0724,1.3778,0.4357,0.3343,0.4374,Non-dominated

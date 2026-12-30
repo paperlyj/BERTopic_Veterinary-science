@@ -1,3 +1,0 @@
-Period,Topics,Topics_with_valid_MNCI,Above_average_topics,Below_average_topics,Average_impact_topics,Mean_topic_MNCI,Median_topic_MNCI,Document_weighted_MNCI,Minimum_MNCI,Maximum_MNCI
-Long-term,77,77,29,48,0,0.9783,0.9552,1.0739,0.5907,2.2528
-Recent,77,77,24,53,0,0.9494,0.9212,1.0684,0.5593,2.2524

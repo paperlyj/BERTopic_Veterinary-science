@@ -1,9 +1,0 @@
-Model,Min_cluster_size,Min_samples,Number_of_topics,Assigned_documents,Outlier_documents,Outlier_ratio_percent,Topic_size_CV,Largest_topic_share_percent,Elapsed_minutes,Source
-M1,100,10,185,81100,32637,28.6951,2.2178,15.3835,2.4292,Generated
-M2,200,10,107,83023,30714,27.0044,1.6636,15.0272,1.9978,Generated
-M3,300,10,77,79798,33939,29.8399,1.4196,15.6345,NaN,E2 baseline reused
-M4,500,10,46,81739,31998,28.1333,1.1423,15.2632,1.5781,Generated
-M5,750,10,24,88722,25015,21.9937,0.8994,14.0619,1.0960,Generated
-M6,1000,10,23,85984,27753,24.401,0.8707,14.5097,1.1294,Generated
-M7,1500,10,8,106257,7480,6.5766,1.4419,59.2243,0.8746,Generated
-M8,2000,10,7,108275,5462,4.8023,1.2738,58.1205,0.8170,Generated
