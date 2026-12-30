@@ -1,0 +1,16 @@
+﻿Topic_ID,Theme,Topic_documents,Matching_documents,Matching_percent,Title_matches,Title_match_percent,Representative_matches,Median_centroid_similarity,Median_semantic_margin,Negative_margin_percent
+T40,Metabolic disorders,644,157,24.3789,103,15.9938,3,0.7005,0.0715,12.7389
+T40,Respiratory disorders,644,113,17.5466,81,12.5776,1,0.6811,0.0948,9.7345
+T40,Exercise and performance,644,197,30.5901,126,19.5652,3,0.7106,0.0853,12.6904
+T40,Gastrointestinal disorders,644,112,17.3913,60,9.3168,0,0.6842,0.0883,10.7143
+T43,Hemostasis and coagulation,597,145,24.2881,93,15.5779,3,0.6834,0.0871,18.6207
+T43,Transfusion medicine,597,77,12.8978,42,7.0352,1,0.6781,0.0854,14.2857
+T43,Gastrointestinal disorders,597,156,26.1307,87,14.5729,2,0.6683,0.0786,8.3333
+T43,Hepatobiliary and pancreatic disorders,597,125,20.9380,83,13.9028,3,0.6619,0.0736,8.0000
+T43,Sepsis and systemic inflammation,597,63,10.5528,33,5.5276,0,0.6919,0.0955,7.9365
+T53,Q fever,496,281,56.6532,259,52.2177,5,0.7711,0.1216,7.8292
+T53,Chlamydial infections,496,172,34.6774,148,29.8387,0,0.6320,0.0472,20.3488
+T56,Peste des petits ruminants,454,156,34.3612,150,33.0396,5,0.7630,0.0963,4.4872
+T56,Lumpy skin disease,454,153,33.7004,140,30.8370,0,0.6975,0.0500,25.4902
+T64,Echinococcosis,385,259,67.2727,244,63.3766,5,0.7407,0.0997,10.8108
+T64,Cysticercosis,385,104,27.0130,85,22.0779,0,0.7073,0.0542,15.3846

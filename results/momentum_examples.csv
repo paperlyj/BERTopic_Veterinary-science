@@ -1,0 +1,5 @@
+﻿Topic_ID,Topic_label,Momentum_impact_category,Slope_pp_per_year,Q_value,MNCI,Documents,Reliable_annual_MNCI_years
+T1,Poultry Nutrition and Performance,Hot / High impact,0.1951,0.0199,1.4839,3280,16
+T4,Wildlife Conservation and Captive Animal Welfare,Hot / Low impact,0.2319,0.0087,0.8037,1929,16
+T2,Semen Quality and Cryopreservation,Cold / High impact,-0.1204,0.0132,1.0652,2293,16
+T5,Medical Mycology and Antifungal Susceptibility,Cold / Low impact,-0.1465,0.0202,0.9474,1393,16

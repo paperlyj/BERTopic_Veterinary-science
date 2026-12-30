@@ -1,0 +1,5 @@
+﻿Panel,Metric,Flagged_n,Other_n,Flagged_Q1,Flagged_median,Flagged_Q3,Other_Q1,Other_median,Other_Q3,U_statistic,Rank_biserial_r,P_value,Q_value
+(a),Median_centroid_similarity,9,68,0.620858,0.662452,0.709980,0.703542,0.731343,0.756852,105.0,-0.656863,0.001478,0.005913
+(b),Median_semantic_margin,9,68,0.071874,0.073567,0.090866,0.072045,0.096197,0.115346,254.0,-0.169935,0.414194,0.414194
+(c),Negative_margin_percent,9,68,14.237856,15.969411,18.478261,7.577150,10.925734,15.011111,454.0,0.483660,0.019355,0.033180
+(d),Representative_term_coverage_percent,9,68,60.000000,70.000000,80.000000,80.000000,90.000000,100.000000,124.5,-0.593137,0.003158,0.009473

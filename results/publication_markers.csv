@@ -1,0 +1,8 @@
+﻿Topic,Topic_ID,Term_rank,Original_term,Matching_documents,Title_matches,Abstract_matches,Abstract_end_matches,Strong_marker_documents,Publisher_organization_documents,Society_organization_documents,Representative_matches,Strong_marker_percent,Abstract_end_percent
+5,T5,7,oxford university,941,0,941,932,941,940,870,3,100.000,99.044
+5,T5,8,society human,921,0,921,917,920,903,887,3,99.891,99.566
+5,T5,9,oxford,941,0,941,932,941,940,870,3,100.000,99.044
+5,T5,10,published oxford,907,0,907,890,907,906,870,3,100.000,98.126
+31,T31,4,british veterinary,372,0,372,346,211,45,372,4,56.720,93.011
+31,T31,5,veterinary association,373,0,373,372,211,45,372,4,56.568,99.732
+31,T31,10,british,373,0,373,346,211,45,372,4,56.568,92.761

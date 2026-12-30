@@ -1,0 +1,11 @@
+﻿Topic_ID,Topic_label,Documents,Slope_pp_per_year,Slope_CI_lower,Slope_CI_upper,R_squared,Q_value,Spearman_rho,Trend
+T5,Medical Mycology and Antifungal Susceptibility,1393,-0.14649,-0.24126,-0.05173,0.61366,0.02021,-0.76970,Cold
+T2,Semen Quality and Cryopreservation,2293,-0.12039,-0.18765,-0.05313,0.68045,0.01315,-0.74545,Cold
+T11,Gastrointestinal Nematodes and Anthelmintic Resistance,859,-0.11626,-0.17396,-0.05856,0.72965,0.00795,-0.87879,Cold
+T27,Bovine Tuberculosis,601,-0.09025,-0.14757,-0.03292,0.62229,0.01978,-0.86667,Cold
+T19,Avian Influenza Virology,767,-0.07142,-0.11403,-0.02881,0.65122,0.01532,-0.69697,Cold
+T37,Veterinary Anesthesia and Sedation,454,-0.06933,-0.10158,-0.03708,0.75440,0.00792,-0.87879,Cold
+T16,Salmonella Infection and Food Safety,771,-0.06795,-0.11839,-0.01752,0.54686,0.03424,-0.74545,Cold
+T32,Estrous Synchronization and Artificial Insemination,501,-0.06765,-0.09939,-0.03591,0.75122,0.00792,-0.87879,Cold
+T33,Equine Viral Diseases and Surveillance,486,-0.06566,-0.09157,-0.03974,0.81013,0.00478,-0.91515,Cold
+T48,Foot-and-Mouth Disease,408,-0.05668,-0.08434,-0.02902,0.73621,0.00795,-0.80606,Cold

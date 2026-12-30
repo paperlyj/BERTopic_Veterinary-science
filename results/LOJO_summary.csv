@@ -1,0 +1,17 @@
+﻿Period,Long-term,Recent
+Exclusion_iterations,34,34
+Minimum_rho,0.840186,0.890609
+Median_rho,0.99235,0.995886
+Maximum_rho,0.999947,0.999869
+Mean_rho,0.980796,0.980202
+Minimum_direction_agreement,85.714286,81.818182
+Median_direction_agreement,97.402597,97.402597
+Minimum_classification_agreement,75.324675,77.922078
+Median_classification_agreement,98.701299,96.103896
+Minimum_hot_topics,16,9
+Maximum_hot_topics,23,16
+Minimum_cold_topics,22,14
+Maximum_cold_topics,30,26
+Significant_reversal_events,3,0
+Absent_topic_events,0,0
+Lowest_rho_journal,Veterinary Parasitology,Theriogenology

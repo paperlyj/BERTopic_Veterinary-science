@@ -1,0 +1,35 @@
+﻿Rank,Journal,Eligible_documents,Assigned_documents,Unassigned_documents,Unassigned_percent,CI_lower,CI_upper,Difference_from_overall_pp,Observed_expected_ratio
+1,Animal,"4,249","2,257","1,992",46.88,45.38,48.38,+17.04,1.571
+2,Lab Animal,352,189,163,46.31,41.17,51.53,+16.47,1.552
+3,Veterinary Anaesthesia and Analgesia,"1,400",803,597,42.64,40.08,45.25,+12.80,1.429
+4,Annual Review of Animal Biosciences,258,149,109,42.25,36.38,48.35,+12.41,1.416
+5,Theriogenology,"6,370","3,842","2,528",39.69,38.49,40.89,+9.85,1.330
+6,Irish Veterinary Journal,376,227,149,39.63,34.81,44.65,+9.79,1.328
+7,Journal of Animal Science and Technology,718,435,283,39.42,35.91,43.04,+9.58,1.321
+8,Animal Reproduction Science,"3,120","1,920","1,200",38.46,36.77,40.18,+8.62,1.289
+9,Journal of Animal Physiology and Animal Nutrition,"2,480","1,553",927,37.38,35.50,39.30,+7.54,1.253
+10,Animal Welfare,814,513,301,36.98,33.73,40.35,+7.14,1.239
+11,Italian Journal of Animal Science,"1,973","1,247",726,36.80,34.70,38.95,+6.96,1.233
+12,Animal Health Research Reviews,193,122,71,36.79,30.30,43.79,+6.95,1.233
+13,Porcine Health Management,467,300,167,35.76,31.55,40.21,+5.92,1.198
+14,Pakistan Veterinary Journal,"1,910","1,236",674,35.29,33.18,37.46,+5.45,1.183
+15,Frontiers in Veterinary Science,"10,796","7,136","3,660",33.90,33.01,34.80,+4.06,1.136
+16,Animals,"22,341","14,853","7,488",33.52,32.90,34.14,+3.68,1.123
+17,BMC Veterinary Research,"5,683","3,789","1,894",33.33,32.11,34.56,+3.49,1.117
+18,Veterinary Sciences,"4,150","2,767","1,383",33.33,31.91,34.77,+3.49,1.117
+19,Veterinary Record,"2,557","1,729",828,32.38,30.60,34.22,+2.54,1.085
+20,Veterinary Quarterly,430,294,136,31.63,27.41,36.17,+1.79,1.060
+21,Veterinary Journal,"3,238","2,231","1,007",31.10,29.53,32.72,+1.26,1.042
+22,Preventive Veterinary Medicine,"3,267","2,291",976,29.87,28.33,31.47,+0.03,1.001
+23,Journal of Feline Medicine and Surgery,"2,049","1,446",603,29.43,27.50,31.44,-0.41,0.986
+24,Veterinary Research,"2,092","1,487",605,28.92,27.02,30.90,-0.92,0.969
+25,Animal Nutrition,"1,106",798,308,27.85,25.29,30.56,-1.99,0.933
+26,Avian Pathology,"1,048",757,291,27.77,25.14,30.56,-2.07,0.931
+27,Applied Animal Behaviour Science,"2,921","2,113",808,27.66,26.07,29.31,-2.18,0.927
+28,Zoonoses and Public Health,"1,432","1,061",371,25.91,23.71,28.24,-3.93,0.868
+29,Veterinary Parasitology,"4,883","3,658","1,225",25.09,23.89,26.32,-4.75,0.841
+30,Veterinary Microbiology,"5,473","4,118","1,355",24.76,23.63,25.92,-5.08,0.830
+31,Transboundary and Emerging Diseases,"3,424","2,657",767,22.40,21.04,23.83,-7.44,0.751
+32,"Comparative Immunology, Microbiology and Infectious Diseases","1,267","1,012",255,20.13,18.01,22.42,-9.71,0.674
+33,Medical Mycology,"2,029","1,994",35,1.72,1.24,2.39,-28.11,0.058
+34,Fish & Shellfish Immunology,"8,871","8,814",57,0.64,0.50,0.83,-29.20,0.022

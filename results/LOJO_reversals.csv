@@ -1,0 +1,4 @@
+﻿Period,Topic_ID,Topic_label,Excluded_journal,Original_slope,Slope,Original_trend,Trend,Original_q,Q_value
+Long-term,T21,Cryptosporidiosis and Giardiasis,Veterinary Parasitology,-0.06754,+0.02654,Cold,Hot,0.00020609,0.0088076
+Long-term,T64,Echinococcosis and Cysticercosis,Veterinary Parasitology,-0.02462,+0.00693,Cold,Hot,0.0030277,0.023273
+Long-term,T65,Ectoparasite Control and Acaricides,Veterinary Parasitology,-0.02794,+0.00409,Cold,Hot,0.00039503,0.046454

@@ -1,0 +1,7 @@
+﻿Population,Text_component,Unit,Documents,Mean,SD,Minimum,P05,P25,Median,P75,IQR,P95,P99,Maximum
+Overall,Title,Words,113737,15.982,4.873,3,9.0,13.0,16.0,19.0,6.0,25.0,29.00,46
+Overall,Abstract,Words,113737,251.394,72.621,20,142.0,205.0,246.0,296.0,91.0,383.0,432.00,748
+Overall,Combined title and abstract,Words,113737,267.376,73.847,23,155.0,220.0,262.0,313.0,93.0,400.0,451.00,764
+Overall,Title,Tokens,113737,25.576,9.330,3,12.0,19.0,25.0,31.0,12.0,43.0,52.00,87
+Overall,Abstract,Tokens,113737,385.448,120.493,22,206.0,303.0,376.0,459.0,156.0,595.0,707.00,1313
+Overall,Combined title and abstract,Tokens,113737,411.024,123.234,25,227.0,327.0,402.0,487.0,160.0,625.0,737.64,1338

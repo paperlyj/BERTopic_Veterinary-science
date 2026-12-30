@@ -1,0 +1,7 @@
+﻿Period,Corpus,Topics,Hot,Cold,Non_significant,Positive_slopes,Negative_slopes,Median_absolute_slope
+Long-term,Original,77,18,30,29,35,42,0.02462
+Long-term,Balanced,77,10,19,48,33,44,0.01716
+Long-term,Equal-weighted,77,9,9,59,31,46,0.01323
+Recent,Original,77,12,24,41,29,48,0.02735
+Recent,Balanced,77,1,3,73,31,46,0.02166
+Recent,Equal-weighted,77,0,1,76,34,43,0.02061

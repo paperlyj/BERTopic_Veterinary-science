@@ -1,0 +1,4 @@
+﻿Population,Strategy,Sequence_limit,Content_limit,Documents,Fully_retained_documents,Fully_retained_percent,Truncated_documents,Truncated_percent,Mean_coverage_percent,SD_coverage_percent,Median_coverage_percent,P25_coverage_percent,P75_coverage_percent,Corpus_token_coverage_percent
+Overall,E1,256,254,113737,9299,8.1759,104438,91.8241,65.8684,17.7686,63.1841,52.1561,77.6758,60.7631
+Overall,E2,512,510,113737,91263,80.2404,22474,19.7596,97.4683,6.6187,100.0000,100.0000,100.0000,96.0089
+Overall,E3,Chunk-based,Full document,113737,113737,100.0000,0,0.0000,100.0000,0.0000,100.0000,100.0000,100.0000,100.0000

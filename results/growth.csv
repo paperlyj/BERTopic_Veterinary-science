@@ -1,0 +1,7 @@
+﻿Period,Corpus,Initial_documents,Final_documents,Absolute_growth,Relative_growth_percent,Fold_change,CAGR_percent
+Long-term,Original corpus,"4,114","12,202","+8,088",+196.60,2.966,+7.517
+Long-term,Balanced corpus,"4,112","5,267","+1,155",+28.09,1.281,+1.664
+Long-term,Excluded journals,2,"6,935","+6,933",+346650.00,3467.500,+72.187
+Recent,Original corpus,"4,905","12,202","+7,297",+148.77,2.488,+10.656
+Recent,Balanced corpus,"4,493","5,267",+774,+17.23,1.172,+1.782
+Recent,Excluded journals,412,"6,935","+6,523",+1583.25,16.833,+36.848

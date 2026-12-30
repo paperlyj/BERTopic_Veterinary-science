@@ -1,0 +1,8 @@
+﻿Characteristic,"Assigned (n = 79,798)","Unassigned (n = 33,939)",Effect size,Adjusted p
+Title length (words),16 (13–19),15 (12–19),−0.0480,<0.0001
+Abstract length (words),245 (204–294),248 (206–301),+0.0315,<0.0001
+Combined text length (words),261 (220–311),264 (221–317),+0.0278,<0.0001
+Citation count,13 (6–27),11 (5–22),−0.0909,<0.0001
+Normalized citation impact,0.769 (0.418–1.349),0.636 (0.320–1.166),−0.1075,<0.0001
+Mean normalized citation impact,1.0739,0.9177,—,—
+"Uncited documents, n (%)","2,325 (2.91)","1,238 (3.65)",1.2611,<0.0001

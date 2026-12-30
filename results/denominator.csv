@@ -1,0 +1,5 @@
+﻿Period,Denominator,Topics,Hot,Cold,Non_significant,Positive_slopes,Negative_slopes,Median_absolute_slope
+Long-term,Original,77,18,30,29,35,42,0.02462
+Long-term,Assigned-only,77,19,28,30,37,40,0.03270
+Recent,Original,77,12,24,41,29,48,0.02735
+Recent,Assigned-only,77,12,20,45,31,46,0.04277

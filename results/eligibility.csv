@@ -1,0 +1,5 @@
+﻿Eligibility_category,Documents,Percent_all_documents,Percent_excluded_documents
+Insufficient title only,47,0.0400,1.27
+Insufficient abstract only,"3,502",2.9817,94.34
+Both title and abstract insufficient,163,0.1388,4.39
+Eligible for topic modeling,"113,737",96.8395,—

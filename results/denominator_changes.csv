@@ -1,0 +1,8 @@
+﻿Period,Topic_ID,Documents,Slope_original,Slope_assigned,Trend_original,Trend_assigned,Q_value_original,Q_value_assigned,Significant_reversal
+Long-term,T22,"1,005",+0.01925,+0.03213,Non-significant,Hot,0.0855275,0.0432104,False
+Long-term,T50,566,-0.01362,-0.01676,Cold,Non-significant,0.0423896,0.0747275,False
+Long-term,T75,305,-0.01091,-0.01388,Cold,Non-significant,0.0477612,0.0741974,False
+Recent,T18,885,-0.03730,-0.04277,Cold,Non-significant,0.0210713,0.0671551,False
+Recent,T23,745,-0.05426,-0.06867,Cold,Non-significant,0.047159,0.0625569,False
+Recent,T26,545,-0.04476,-0.05644,Cold,Non-significant,0.044436,0.059515,False
+Recent,T53,325,-0.02123,-0.02621,Cold,Non-significant,0.0342432,0.0579144,False

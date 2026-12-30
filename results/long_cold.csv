@@ -1,0 +1,11 @@
+﻿Topic_ID,Topic_label,Documents,Slope_pp_per_year,Slope_CI_lower,Slope_CI_upper,R_squared,Q_value,Spearman_rho,Trend
+T5,Medical Mycology and Antifungal Susceptibility,2223,-0.19569,-0.26709,-0.12429,0.71168,0.00021,-0.91471,Cold
+T11,Gastrointestinal Nematodes and Anthelmintic Resistance,1474,-0.14652,-0.18662,-0.10643,0.81442,0.00002,-0.94412,Cold
+T2,Semen Quality and Cryopreservation,3213,-0.11337,-0.15989,-0.06684,0.66114,0.00040,-0.76471,Cold
+T7,Tick-borne Pathogens and Diseases,1850,-0.11255,-0.15464,-0.07045,0.70135,0.00022,-0.83824,Cold
+T26,Toxoplasmosis and Neosporosis,929,-0.09078,-0.11374,-0.06783,0.83713,0.00001,-0.93824,Cold
+T24,Ruminant Viral Diseases,959,-0.07564,-0.09212,-0.05917,0.87387,0.00000,-0.92647,Cold
+T21,Cryptosporidiosis and Giardiasis,1051,-0.06754,-0.09203,-0.04306,0.71430,0.00021,-0.77941,Cold
+T16,Salmonella Infection and Food Safety,1143,-0.06409,-0.08828,-0.03991,0.69765,0.00023,-0.82353,Cold
+T15,Oocyte Maturation and Embryo Development,1159,-0.06312,-0.09401,-0.03224,0.57852,0.00160,-0.75882,Cold
+T27,Bovine Tuberculosis,896,-0.05962,-0.09148,-0.02777,0.53511,0.00282,-0.78824,Cold

@@ -1,0 +1,7 @@
+﻿Topic_ID,Theme,Topic_documents,Broad_matches,Broad_percent,Strict_matches,Strict_percent,Strict_title_matches,Strict_representative_matches,Difference_pp
+T53,Q fever,496,281,56.6532,279,56.2500,257,5,-0.4032
+T53,Chlamydial infections,496,172,34.6774,172,34.6774,140,0,0.0000
+T56,Peste des petits ruminants,454,156,34.3612,155,34.1410,149,5,-0.2203
+T56,Lumpy skin disease,454,153,33.7004,153,33.7004,139,0,0.0000
+T64,Echinococcosis,385,259,67.2727,255,66.2338,233,5,-1.0390
+T64,Cysticercosis,385,104,27.0130,101,26.2338,67,0,-0.7792

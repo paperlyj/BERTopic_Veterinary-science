@@ -1,0 +1,11 @@
+﻿Topic_ID,Topic_label,Documents,Slope_pp_per_year,Slope_CI_lower,Slope_CI_upper,R_squared,Q_value,Spearman_rho,Trend
+T1,Poultry Nutrition and Performance,3717,0.22656,0.18024,0.27289,0.88711,0.00000,0.90000,Hot
+T3,Rumen Fermentation and Methane Emissions,2921,0.15997,0.11729,0.20266,0.82190,0.00002,0.87647,Hot
+T6,Pig Nutrition and Gut Health,2125,0.14192,0.10525,0.17859,0.83111,0.00001,0.88235,Hot
+T4,Wildlife Conservation and Captive Animal Welfare,2226,0.13110,0.07303,0.18916,0.62618,0.00074,0.73824,Hot
+T12,Animal Genomics and Genetic Improvement,1291,0.08610,0.05969,0.11250,0.77748,0.00004,0.84118,Hot
+T10,Porcine Respiratory and Enteric Viruses,1502,0.07999,0.04890,0.11108,0.68507,0.00026,0.81471,Hot
+T57,Deep Learning and Precision Livestock Farming,453,0.06793,0.04203,0.09383,0.69326,0.00024,0.95410,Hot
+T60,Animal Mitogenomics and Phylogenetics,430,0.05544,0.03361,0.07727,0.67939,0.00029,0.83824,Hot
+T51,Muscle and Adipose Tissue Development,538,0.05165,0.03581,0.06749,0.77745,0.00004,0.90588,Hot
+T9,Veterinary Oncology,1569,0.04184,0.01349,0.07020,0.41710,0.01204,0.67647,Hot
